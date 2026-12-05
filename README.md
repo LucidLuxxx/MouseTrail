@@ -1,2 +1,2 @@
-# Mouse-Trail
+# MouseTrail
 Visualize your mouse polling rate to compare the difference between polling rates. 
